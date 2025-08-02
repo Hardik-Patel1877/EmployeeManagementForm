@@ -1,0 +1,53 @@
+.emp-list {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.heading-list {
+  margin-top: 50px;
+  margin-bottom: 40px;
+  font-size: 22px;
+  text-align: center;
+  color: #222;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: sans-serif;
+  text-align: left;
+}
+
+.table-headind th {
+  background-color: #f0f0f0;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.table-body td {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+
+.edit-btn, .delete-btn {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  color: #000;
+  margin: 5px;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  margin: 5px;
+}
+

@@ -1,0 +1,53 @@
+*{
+  padding: 0%;
+  margin: 0%;
+}
+
+.container {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding-left: 35px;
+}
+
+.heading-form {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+.first-name,
+.last-name,
+.job-title,
+.job-dec,
+.job-role {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  border: 1px solid green;
+  border-radius: 3px;
+}
+
+.submit-btn {
+  padding: 10px;
+  width: 95%;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover{
+  font-weight: bold;
+}
